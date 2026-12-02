@@ -27,6 +27,7 @@ An attacker could exploit this vulnerability to prevent legitimate users from ac
 
 Regular expressions are useful for validating information, but they can introduce several problems when implemented incorrectly.
 
+
 | Common problem | Explanation | Mitigation |
 | :--- | :--- | :--- |
 | Catastrophic backtracking | The regex engine repeatedly tries different matching combinations, potentially consuming excessive CPU resources. | Avoid nested repetition and overlapping alternatives. |
