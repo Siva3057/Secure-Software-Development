@@ -13,6 +13,7 @@ Sensitivity to Configuration and Prompts: The study emphasizes that the success 
 Remaining Bottlenecks: While automated refinement reduces manual overhead, LLMs can still suffer from context misapplication—misinterpreting complex code dependencies or applying localized fixes that break broader program architecture.
 
 2. Understanding the Complexity of Artificially Generated Code
+
 Drawing from comprehensive empirical evaluations like Liu et al. (2024) ("No Need to Lift a Finger Anymore? Assessing the Quality of Code Generation by ChatGPT", IEEE Transactions on Software Engineering), our understanding of the complexity of AI-generated code involves several key dimensions:
 
 Functional Correctness vs. Structural Complexity: ChatGPT and similar LLMs excel at generating code snippets for routine, well-defined algorithmic problems (e.g., standard LeetCode-style logic) where the problem space is self-contained. However, as the algorithmic or structural complexity increases (e.g., deep nested logic, multi-component state management, or intricate data flows), the rate of logical errors and syntax faults increases.
