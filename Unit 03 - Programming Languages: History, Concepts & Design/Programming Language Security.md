@@ -65,20 +65,13 @@ However, C has security disadvantages. Developers must manage memory manually, w
 Critical comparison
 
 | Factor | Python | C |
-
 | :--- | :--- | :--- |
-
 | Memory management | Automatic | Manual |
-
 | Buffer overflow protection | Stronger by default | Requires careful management |
-
 | Performance | Generally slower | Generally faster |
-
 | Hardware access | Limited and usually indirect | Direct and extensive |
-
 | Development complexity | Relatively easy | More complex |
-
-| Operating system development | Limited suitability | Highly suitable 
+| Operating system development | Limited suitability | Highly suitable |
 
 Although Python offers advantages in readability and memory safety, its runtime requirements and performance overhead make it less suitable for developing operating system kernels. C provides the low-level control and efficiency required for this purpose.
 
