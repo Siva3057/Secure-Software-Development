@@ -6,7 +6,9 @@ This is an exercise to create a RESTful API using Python Flask. Click [here](htt
 
 Run the API.py code. Take a screenshot of the terminal output. What command did you use to compile and run the code?
 
-Python is interpreted, so there's no separate compile step. It compiles to bytecode automatically when run.
+Python is interpreted, so there's no separate compile step. It compiles to bytecode automatically when run. 
+
+Screenshot above Code Result.png
 
 **Question 2**
 
@@ -63,8 +65,6 @@ Platform engineering and observability. GitOps manages infrastructure from versi
 AI workloads. The same platforms now host machine learning services. Among organisations hosting generative AI models, 66% use Kubernetes for at least some inference (CNCF, 2026). cncf
 
 These technologies mostly extend microservices rather than replace them. The trade-off remains complexity, and for small teams a well-structured monolith may still be the better choice.
-
-
 
 References:
 
